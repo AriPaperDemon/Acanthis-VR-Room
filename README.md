@@ -1,5 +1,5 @@
 # Acanthis-VR-Room
-This is a sample room for Acanthis VR<br><br>
+This is a sample room for Acanthis VR. I hope to eventually turn this into a VR bartending rhythm game!<br><br>
 
 https://polyhaven.com/a/wood_table<br>
 https://polyhaven.com/a/lacquered_cherry_wood<br>
